@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ScamPlus — Campus Merch</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="update.css">
+<body class="locked"><div id="shop" hidden><header><div class="wrap row"><div class="brand"><svg viewBox="0 0 48 48" width="46" fill="#ffdc38" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="M14 19Q15 -10 33 16"/><path d="M6 14L40 11L45 42L4 45Z"/><path d="M18 23v3m10-4v3m-13 6q10 12 18-2" fill="none"/></svg>ScamPlus</div>
+<label class="search row"><i data-i="Search"></i><input id="query" placeholder="Search for disappointment..." type="search" aria-label="Search merch"></label>
+<nav class="row"><button id="modes"><i data-i="Gamepad2"></i> Modes <i data-i="ChevronDown"></i></button><button id="account" aria-label="Profile"></button><button id="bag"><i data-i="ShoppingBag"></i><span>Bag</span><b id="count">0</b></button></nav></div></header>
+<section class="banner"><div class="wrap"><small>CAMPUS EXCLUSIVES &nbsp; / &nbsp; VOL. 01</small><h1>The Campus Edit.</h1><p>We value your time. That’s why we waste it.</p></div></section><div class="strip"><div class="row wrap"><span>✦</span><strong id="news">100% OFF EVERYTHING</strong><span>✦</span><strong class="extra">TRUSTED BY 0 STUDENTS</strong><span class="extra">✦</span><strong id="aura"></strong><span>✦</span><strong id="patience"></strong><span>✦</span></div></div>
+<main class="wrap"><div class="row tools"><h2 id="heading">The Merch</h2><small id="total"></small><div class="row controls"><button id="liked" aria-label="Show favourites"><i data-i="Heart"></i></button><button id="filter"><i data-i="SlidersHorizontal"></i>Filters</button><button id="sort"></button></div></div><div id="grid"></div></main>
+<footer>ScamPlus © 2026 • Fake orders only. No payments, no parcels. • <a href="NOTICES.txt" target="_blank" rel="noopener">Credits</a></footer>
+</div><div id="entry">
+<section class="campaign">
+<img id="cover" src="6.jpg" alt="Campus collection lookbook">
+<div class="mark"></div>
+<div class="caption"><small>SCAMPLUS ORIGINALS &nbsp; / &nbsp; DROP 01</small>
+<h1 id="headline">The Campus<br>Edit<span>.</span></h1>
+<div class="row line"><div id="slides"></div><div class="row"><button aria-label="Previous look" onclick="slide(-1)">←</button><button aria-label="Next look" onclick="slide(1)">→</button></div></div>
+</div></section>
+<section class="auth">
+<div class="progress"><b>01</b> Login <hr><b>02</b> DOB <hr><b>03</b> Verify</div>
+<div class="access">
+<div id="login">
+<div class="loginTabs"><button id="pinMode" aria-pressed="true" onclick="mobileMode(false)">Campus PIN</button><button id="phoneMode" aria-pressed="false" onclick="mobileMode(true)">Mobile number</button></div>
+<section id="rotary" hidden>
+<div class="readout">
+<div class="row line"><output id="digits" aria-live="polite"></output><div><button type="button" aria-label="Backspace" id="undo">⌫</button> <button type="button" aria-label="Clear number" id="erase">Clear</button></div></div>
+<div id="slots"></div></div>
+<div id="telephone">
+<div id="meter"></div><div id="wheel"></div>
+<div class="hub"><b>SCAMPLUS</b><small id="action">ROTARY</small><strong id="dialText">DIAL</strong><span id="hintDial">DRAG TO STOP</span></div>
+<div class="brass">STOP</div>
+</div>
+<div class="metrics"><div>SPRING<b id="tension">0%</b></div><div>PULSES<b id="pulses">–</b></div><div>GOVERNOR<b>10 pps</b></div></div>
+<p id="dialHelp">Drag a digit clockwise to the brass stop, then release. Use any 10 demo digits. No SMS or storage.</p>
+<button class="enter" disabled id="call">Dial 10 digits</button>
+</section>
+<form id="pinForm">
+<h2>Welcome back<span>.</span></h2><p>Log in to access the campus store.</p>
+<label for="alias">Campus alias</label><div class="field"><i data-i="UserRound"></i><input id="alias" maxlength="22" placeholder="Enter a nickname" autocomplete="off" required></div>
+<div class="row line"><label for="passcode">Demo PIN</label><button type="button" class="link" onclick="newPin()">Change PIN</button></div>
+<div class="field"><i data-i="KeyRound"></i><input id="passcode" placeholder="Type the PIN backwards" inputmode="numeric" autocomplete="off" maxlength="4" required><output id="code"></output></div>
+<p id="error" role="status"></p>
+<button class="enter">Log in <i data-i="ArrowRight"></i></button>
+</form><div class="or">or</div>
+<button type="button" class="guest" onclick="verify('Guest')">Continue as guest</button>
+<small class="privacy"><i data-i="ShieldCheck"></i> Demo only. No real account or payment needed.</small>
+</div>
+<div id="captcha" hidden>
+<h2>Machhar CAPTCHA<span>.</span></h2><p>Swat three mosquitoes to get in. The first one brings backup.</p>
+<div class="row line"><b id="bugs"></b><small>Tap to swat</small></div>
+<div id="arena" class="arena"></div><p id="missed"></p>
+<button class="guest" onclick="backToLogin()">Back to login</button>
+</div></div>
+</section></div>
+<aside id="buddy"><div id="comment" aria-live="polite">Psst… read the PIN<br>right to left.</div>
+<button id="imp" aria-label="Ask Pip for a hint">
+<svg viewBox="0 0 105 100" stroke="#16151c" stroke-linejoin="round" stroke-width="3.3" fill="#a586ff">
+<path d="M22 45Q2 31 13 9Q21 25 39 23M65 23Q86 25 90 6Q101 28 83 43" fill="#24222d"/>
+<path d="M18 48Q17 18 52 17Q85 16 88 48L91 67Q92 89 54 89Q12 89 14 66Z"/>
+<path d="M12 53C14 2 86 0 92 50" fill="none" stroke-width="6"/>
+<rect x="5" y="44" width="15" height="27" fill="#ffe044" rx="6"/><rect x="85" y="44" width="15" height="27" fill="#ffe044" rx="6"/>
+<g fill="white"><path d="M24 38Q45 48 53 47Q47 69 31 60Q23 56 24 38ZM53 47Q72 43 81 35Q85 57 70 60Q56 62 53 47Z"/>
+<path d="M38 68Q51 74 68 65Q56 84 38 68Z"/></g>
+<path d="M41 46v7m22-8v7" stroke-width="8" stroke-linecap="round"/>
+<path d="M95 66Q94 85 71 79" fill="none"/><rect x="65" y="74" width="13" height="8" rx="4" fill="#222"/>
+</svg></button></aside>
+<dialog id="pop"></dialog><div id="toast" role="status"></div>
+<script src="matter.min.js"></script><script src="icons.js"></script><script src="art.js"></script><script src="app.js"></script><script src="entry.js"></script><script src="rage.js"></script><script src="rotary.js"></script><script src="orbit.js"></script><script src="cow.js"></script></html>
